@@ -1,0 +1,20 @@
+slack_webhook_url: "https://hooks.slack.com/service/YOUR/WEBHOOK/URL"
+log_path: "/var/log/hng_access.log"
+audit_log_path : "var/log/detector/audit.log"
+
+dashboarb_port: 8080
+
+detection:
+  window_seconds: 60
+  baseline_window_minutes: 30
+  baseline_recalc_interval_seconds: 60
+  zscore_threshold: 3
+  spike_multiplier: 5
+  error_rate_multiplier: 3
+  tightened_zscore_threshold: 2.0
+  min_baseline_samples: 300
+
+unban_durations:
+  - 10m
+  - 30m
+  - 2h
