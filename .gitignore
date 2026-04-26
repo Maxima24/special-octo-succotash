@@ -1,0 +1,15 @@
+# Go
+detector/detector
+*.exe
+*.out
+
+# Environment
+.env
+
+# Docker
+*.log
+
+# OS
+.DS_Store
+Thumbs.dbconfig.yaml
+config.yaml
